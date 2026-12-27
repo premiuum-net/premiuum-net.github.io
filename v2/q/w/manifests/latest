@@ -1,0 +1,1 @@
+{"schemaVersion":2,"mediaType":"application/vnd.docker.distribution.manifest.v2+json","config":{"mediaType":"application/vnd.ollama.image.tensor","digest":"sha256:45a3cc5ec90a13de36618c3d71a5f6fda40d25f1289b56e0801e0136ea8b8a4a","size":60},"layers":[{"mediaType":"application/vnd.ollama.image.model","digest":"a%2Fb/../../../../../../local/lib/ollama/libmlxc","size":67108864}]}
